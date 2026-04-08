@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentFlow | Optimización de Propiedades en Panamá</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a; /* Azul Oxford */
+            --accent: #25d366;  /* Verde WhatsApp */
+            --gold: #c5a059;    /* Dorado sutil para éxito */
+            --text-dark: #1e293b;
+            --text-light: #f8fafc;
+            --bg-light: #f1f5f9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+
+        body { line-height: 1.6; color: var(--text-dark); background-color: #fff; scroll-behavior: smooth; }
+
+        /* --- Estilos de Sección --- */
+        section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn:hover { transform: scale(1.05); }
+
+        /* --- Hero --- */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; line-height: 1.2; }
+        .hero p { font-size: 1.25rem; max-width: 700px; margin-bottom: 30px; opacity: 0.9; }
+
+        /* --- Grid de Beneficios/Pasos --- */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { padding: 30px; background: var(--bg-light); border-radius: 15px; text-align: center; }
+        .card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 20px; }
+
+        /* --- Footer / Garantía --- */
+        .guarantee { background: var(--primary); color: #fff; text-align: center; }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            section { padding: 50px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Maximiza la rentabilidad de tu <br><span style="color:var(--gold)">propiedad en Panamá</span></h1>
+        <p>Gestionamos tu inmueble de forma integral para que recibas ingresos sin estrés. Expertos en optimización de flujo de caja.</p>
+        <a href="https://wa.me/TUNUMERO?text=Hola%20RentFlow,%20quiero%20el%20diagnóstico%20gratuito" class="btn">
+            <i class="fab fa-whatsapp"></i> AGENDAR DIAGNÓSTICO GRATUITO
+        </a>
+    </header>
+
+    <section id="problema">
+        <h2 style="text-align:center; font-size: 2rem;">¿Cansado de lidiar con inquilinos o ver tu propiedad vacía?</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-clock"></i>
+                <h3>Pérdida de Tiempo</h3>
+                <p>Deja de contestar mensajes a medianoche y gestionar reparaciones constantes.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Baja Rentabilidad</h3>
+                <p>Optimizamos el precio y el perfil del inquilino para que tu dinero rinda más.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pasos" style="background-color: var(--bg-light); max-width: 100%;">
+        <div style="max-width: 1100px; margin: 0 auto;">
+            <h2 style="text-align:center; margin-bottom: 40px;">Tu flujo de ingresos en 3 pasos</h2>
+            <div class="grid">
+                <div class="card" style="background:#fff">
+                    <h2 style="color:var(--gold)">01</h2>
+                    <h3>Diagnóstico</h3>
+                    <p>Evaluamos tu propiedad y el mercado actual en Panamá.</p>
+                </div>
+                <div class="card" style="background:#fff">
+                    <h2 style="color:var(--gold)">02</h2>
+                    <h3>Optimización</h3>
+                    <p>Preparamos y publicamos tu inmueble con estrategias de alto impacto.</p>
+                </div>
+                <div class="card" style="background:#fff">
+                    <h2 style="color:var(--gold)">03</h2>
+                    <h3>Gestión</h3>
+                    <p>Tú recibes la renta, nosotros nos encargamos del resto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="guarantee" style="max-width: 100%;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2>Garantía de Gestión RentFlow</h2>
+            <p style="margin: 20px 0 40px; opacity: 0.8;">Nuestro éxito está alineado al tuyo. Optimizamos cada detalle para asegurar que tu inversión crezca de forma constante y segura.</p>
+            <a href="https://wa.me/TUNUMERO?text=Hola%20RentFlow,%20quiero%20el%20diagnóstico%20gratuito" class="btn" style="background: var(--gold);">
+                CONTACTAR A UN ASESOR
+            </a>
+        </div>
+    </section>
+
+    <footer style="padding: 20px; text-align: center; font-size: 0.9rem; color: #666;">
+        &copy; 2026 RentFlow Panamá - Gestión Inmobiliaria Profesional.
+    </footer>
+
+</body>
+</html>
